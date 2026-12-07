@@ -11,7 +11,7 @@ export const profile = {
   summary: [
     'Frontend Engineer with 3+ years of experience delivering enterprise SaaS in React.js and Next.js — dashboards, role-based access control, billing, data-heavy tables, and real-time monitoring UIs.',
     'Comfortable across the stack: Node.js / Express / MongoDB on the backend, Electron for cross-platform desktop, and MQTT / Socket.IO for real-time device control.',
-    'Currently exploring AI-first product UI — shipped RepoCrawler, an open-source AI contributor-onboarding tool for GitHub repositories, in production.',
+    'Currently shipping open-source products: Marginalia (collaborative notebook with Yjs CRDT multiplayer and offline-first sync) and RepoCrawler (AI contributor-onboarding for GitHub).',
   ],
 
   about: {
@@ -19,7 +19,7 @@ export const profile = {
       'Frontend Engineer with 3+ years at Rapidise Inc., owning frontend delivery of 15+ production modules on a globally-deployed enterprise SaaS surveillance platform — dashboards, device configuration, billing, role-based access control, and live video.',
       'My core stack is React.js, Next.js, and TypeScript, with Redux Toolkit, TanStack Query, React Hook Form, Material UI, Tailwind CSS, and React Flow. I translate Figma designs into pixel-perfect production UIs and think carefully about loading, empty, error, and streaming states.',
       'I also contribute backend when the feature needs it — REST endpoints in Node.js / Express, MongoDB query optimization, JWT / RBAC middleware, and Puppeteer-based PDF pipelines. I built and ship a cross-platform Electron desktop app (Windows / macOS / Linux) for wellness-pod audio control.',
-      'Outside the day job, I am building RepoCrawler — an open-source AI tool that generates personalised contributor onboarding plans for any GitHub repository. It is where I iterate on AI-UI patterns: streaming responses, cited outputs, confidence states, and cost-controlled LLM pipelines.',
+      'Outside the day job, I ship open-source products. Marginalia is a collaborative notebook for engineers — rich-text block editor on Tiptap/ProseMirror, real-time multiplayer with Yjs CRDT (self-hosted y-websocket on Fly.io), offline-first via IndexedDB, and a strict TypeScript codebase with Jest + Playwright coverage. RepoCrawler is the earlier one — an AI tool that generates personalised contributor onboarding plans for any GitHub repository, where I iterate on AI-UI patterns like streaming responses, cited outputs, and cost-controlled LLM pipelines.',
     ],
 
     focusAreas: [
@@ -171,6 +171,39 @@ export const profile = {
     },
   ],
   projects: [
+    {
+      title: 'Marginalia — Collaborative Notebook for Engineers',
+      description:
+        'An open-source collaborative notebook with rich-text blocks, slash commands, keyboard-first ⌘K palette, real-time multiplayer, and offline-first persistence. Editor built on Tiptap + ProseMirror with a custom slash menu and bubble-menu formatting; collaboration via Yjs CRDT over a self-hosted y-websocket relay (deployed on Fly.io) with IndexedDB offline cache that resyncs on reconnect. Shipped as a PWA with service-worker shell caching. Measured on production: LCP 0.96 s, CLS 0.00, TTFB 24 ms, 153 KB initial JS, Lighthouse 96 / 100 / 100 (A11y / Best Practices / SEO), and 25 Jest + 9 Playwright tests passing in CI.',
+      tech: [
+        'Next.js 15',
+        'React 19',
+        'TypeScript (strict)',
+        'Tiptap / ProseMirror',
+        'Yjs CRDT',
+        'y-websocket',
+        'y-indexeddb',
+        'Tailwind CSS',
+        'Framer Motion',
+        'Zustand',
+        'cmdk',
+        'Jest',
+        'React Testing Library',
+        'Playwright',
+        'Fly.io',
+        'Vercel',
+      ],
+      links: {
+        live: 'https://marginalia-vert.vercel.app',
+        source: 'https://github.com/hardikparmarsde/marginalia',
+      },
+      images: [
+        '/projects/marginalia-1.png',
+        '/projects/marginalia-2.png',
+        '/projects/marginalia-3.png',
+        '/projects/marginalia-4.png',
+      ],
+    },
     {
       title: 'RepoCrawler — AI Contributor Onboarding for GitHub',
       description:
