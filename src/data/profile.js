@@ -234,17 +234,5 @@ export const profile = {
         '/projects/repocrawler-4.png',
       ],
     },
-    {
-      title: 'LinkSphere — Social Media App',
-      description:
-        'A full-stack social media app with JWT authentication, post feed with image uploads, encrypted persistence, and light / dark theme support. Backend is an Express + MongoDB API with rate-limited endpoints and Cloudinary-backed media storage.',
-      tech: ['React.js', 'Redux Toolkit', 'Tailwind CSS', 'Express', 'JWT', 'MongoDB', 'Cloudinary'],
-      links: {
-        live: 'https://social-media-app-ochre-gamma.vercel.app/',
-        source: 'https://github.com/hardikparmarsde/social-media-app',
-        backend: 'https://github.com/hardikparmarsde/social-media-api',
-      },
-      images: ['/projects/linksphere-1.png', '/projects/linksphere-2.png', '/projects/linksphere-3.png'],
-    },
   ],
 };
