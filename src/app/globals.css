@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  :root.dark {
+    color-scheme: dark;
+  }
+  html,
+  body {
+    background: #faf7f2;
+    color: #1a1a1a;
+  }
+  .dark html,
+  .dark body {
+    background: #0a0a0a;
+    color: #e4e4e7;
+  }
+}
+
+/* Paper grain for editorial palette */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.dark body::before {
+  opacity: 0.025;
+}
+
+/* Scrollbar — warm neutral on light, zinc on dark */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d6d3d1;
+  border-radius: 4px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #27272a;
+}
+
+/* Selection */
+::selection {
+  background: #fed7aa;
+  color: #1a1a1a;
+}
+.dark ::selection {
+  background: rgba(252, 211, 77, 0.3);
+  color: #fff;
+}
+
+/* ---- Editorial helpers ---- */
+.link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(0, 0, 0, 0.25);
+  text-decoration-thickness: 1px;
+  transition: text-decoration-color 0.15s;
+}
+.link:hover {
+  text-decoration-color: rgba(0, 0, 0, 0.9);
+}
+.dark .link {
+  text-decoration-color: rgba(228, 228, 231, 0.3);
+}
+.dark .link:hover {
+  text-decoration-color: rgba(228, 228, 231, 0.9);
+}
+
+.accent {
+  color: #c2410c;
+}
+.dark .accent {
+  color: #fb923c;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: 3px;
+  border: 1px solid #d6d3d1;
+  background: rgba(255, 255, 255, 0.4);
+  color: #44403c;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  white-space: nowrap;
+}
+.dark .chip {
+  border-color: #27272a;
+  background: rgba(24, 24, 27, 0.5);
+  color: #a1a1aa;
+}
+
+.divider {
+  height: 1px;
+  background: rgba(0, 0, 0, 0.15);
+}
+.dark .divider {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

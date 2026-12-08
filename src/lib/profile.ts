@@ -1,0 +1,211 @@
+export type ProjectLinks = { live?: string; source?: string; caseStudy?: string };
+
+export type Project = {
+  slug: string;
+  title: string;
+  tagline: string;
+  description: string; // longer paragraph
+  subdescription?: string; // optional second paragraph
+  tech: string[];
+  highlights?: string; // measured numbers etc
+  links: ProjectLinks;
+  date: string; // "Dec 2026"
+  images?: string[];
+};
+
+export type Post = {
+  slug: string;
+  title: string;
+  excerpt: string;
+  date: string; // "07 Dec 2026"
+  readTime: string; // "6 min"
+};
+
+export type ExperienceEntry = {
+  role: string;
+  company: string;
+  location?: string;
+  period: string;
+  body: string;
+};
+
+export type FocusArea = { kicker: string; title: string; body: string };
+
+export type Profile = {
+  name: string;
+  title: string;
+  email: string;
+  links: { github: string; linkedin: string; twitter?: string };
+  hero: { intro: string[] };
+  about: { paragraphs: string[]; focusAreas: FocusArea[] };
+  projects: Project[];
+  posts: Post[];
+  experience: ExperienceEntry[];
+  education: { program: string; institute: string; year: string; location: string; score?: string }[];
+};
+
+export const profile: Profile = {
+  name: 'Hardik Parmar',
+  title: 'Frontend Engineer',
+  email: 'hardikparmar7001@gmail.com',
+  links: {
+    github: 'https://github.com/hardikparmarsde',
+    linkedin: 'https://linkedin.com/in/hardik-parmar-9a51b3183',
+  },
+
+  hero: {
+    intro: [
+      'A frontend engineer shipping collaborative tools and AI interfaces. Three years at Rapidise building a globally-deployed enterprise SaaS platform — dashboards, access control, billing, live video. Now shipping open-source in the margins.',
+    ],
+  },
+
+  about: {
+    paragraphs: [
+      "I've spent three years at Rapidise owning frontend delivery of fifteen production modules on a globally-deployed enterprise SaaS surveillance platform — dashboards, device configuration, billing, role-based access control, live video with timeline scrubbing.",
+      'My core stack is React, Next.js, and TypeScript, with Redux Toolkit, TanStack Query, React Hook Form, Material UI, Tailwind, and React Flow. I translate Figma into pixel-perfect UIs and think carefully about loading, empty, error, and streaming states — the places where products feel unfinished when nobody pays attention to them.',
+      'I contribute backend when a feature needs it: REST endpoints in Node/Express, MongoDB query optimization, JWT/RBAC middleware, Puppeteer-based PDF pipelines. I shipped a cross-platform Electron desktop app for IoT audio hardware control across Windows, macOS, and Linux, with signed installers for all three.',
+      "Outside work I write code because I like writing code. Marginalia and RepoCrawler are where I iterate on patterns I can't try at the day job — CRDT merges, streaming LLM responses, offline-first sync, the ergonomics of cited AI output.",
+    ],
+    focusAreas: [
+      {
+        kicker: '· Scale',
+        title: 'Frontend Engineering',
+        body: 'Reusable component architectures, design-system discipline, pixel-accurate Figma translation.',
+      },
+      {
+        kicker: '· Pattern',
+        title: 'AI-First Product UI',
+        body: 'Citations, confidence states, "no match" handling, streaming responses, cost-controlled LLM pipelines.',
+      },
+      {
+        kicker: '· Platform',
+        title: 'Realtime & Cross-platform',
+        body: 'MQTT, Socket.IO, WebSocket-driven UIs; Electron desktop for Win/Mac/Linux with offline.',
+      },
+    ],
+  },
+
+  projects: [
+    {
+      slug: 'marginalia',
+      title: 'Marginalia',
+      tagline: 'A collaborative notebook for engineers',
+      description:
+        'A rich-text block editor built on Tiptap/ProseMirror, with real-time multiplayer through Yjs CRDT and an offline-first persistence layer. The goal was a tool that worked like Notion but lived on your own infrastructure — the kind of editor you wouldn’t be embarrassed to ship.',
+      subdescription:
+        "The hard parts were honest ones: bridging ProseMirror's ordered steps with Yjs's commutative updates without flicker; hitting 60 fps on 10,000-block documents without writing a windowing library; and offline edits that don't clobber on reconnect. Numbers below are measured on prod, not aspirational.",
+      tech: [
+        'Next.js 15',
+        'React 19',
+        'TypeScript',
+        'Tiptap/ProseMirror',
+        'Yjs CRDT',
+        'y-websocket',
+        'IndexedDB',
+        'Tailwind',
+        'Framer Motion',
+        'Jest · Playwright',
+      ],
+      highlights:
+        'LCP 0.96 s · CLS 0.00 · TTFB 24 ms · 153 KB initial JS · Lighthouse 96 / 100 / 100 · 25 Jest + 9 Playwright tests passing.',
+      links: {
+        live: 'https://marginalia-vert.vercel.app',
+        source: 'https://github.com/hardikparmarsde/marginalia',
+        caseStudy: '/projects/marginalia',
+      },
+      date: 'Dec 2026',
+      images: [
+        '/projects/marginalia-1.png',
+        '/projects/marginalia-2.png',
+        '/projects/marginalia-3.png',
+        '/projects/marginalia-4.png',
+      ],
+    },
+    {
+      slug: 'repocrawler',
+      title: 'RepoCrawler',
+      tagline: 'AI contributor-onboarding for GitHub',
+      description:
+        'Paste a repository URL; in under a minute, get issues scored by skill match, a codebase map with difficulty tags, extracted contribution conventions, and a recommended first PR for your profile.',
+      subdescription:
+        "Multi-provider LLM pipeline (Claude + Gemini) so the ground never shifts when one model regresses. Streaming server actions. Daily per-user rate limits. A nightly eval harness that benchmarks precision@3 against a ten-repo gold set — because you can't improve a prompt you aren't measuring.",
+      tech: [
+        'Next.js 16',
+        'React 19',
+        'TypeScript',
+        'Drizzle + Postgres',
+        'Anthropic',
+        'Google GenAI',
+        'NextAuth',
+        'Octokit',
+      ],
+      links: {
+        live: 'https://repocrawler.vercel.app',
+        source: 'https://github.com/hardikparmarsde/repocrawler',
+      },
+      date: 'Oct 2026',
+      images: ['/projects/repocrawler-1.png', '/projects/repocrawler-2.png', '/projects/repocrawler-3.png', '/projects/repocrawler-4.png'],
+    },
+  ],
+
+  posts: [
+    {
+      slug: 'bridging-prosemirror-yjs',
+      title: 'Bridging ProseMirror and Yjs without the flicker',
+      excerpt:
+        'Two cursors on the same character, no conflict modal, no visual flicker. The subtlety is in selection mapping.',
+      date: '07 Dec 2026',
+      readTime: '6 min',
+    },
+    {
+      slug: 'content-visibility-virtualization',
+      title: 'content-visibility: auto, or how browsers virtualize for free',
+      excerpt:
+        'Sixty frames per second on a ten-thousand-block document, without writing a single line of windowing code.',
+      date: '22 Nov 2026',
+      readTime: '4 min',
+    },
+    {
+      slug: 'pwa-offline-sync',
+      title: 'Shipping a PWA that actually works offline',
+      excerpt:
+        'The service-worker pattern that stopped losing writes. Why IndexedDB + background sync is finally practical in 2026.',
+      date: '14 Oct 2026',
+      readTime: '7 min',
+    },
+  ],
+
+  experience: [
+    {
+      role: 'Software Development Engineer',
+      company: 'Rapidise Inc.',
+      location: 'Ahmedabad',
+      period: 'Aug 2023 → present',
+      body: 'Owned frontend delivery of 15+ production modules on a globally-deployed enterprise SaaS platform. Real-time dashboards, live-updating charts, filterable admin tables, billing with plan-based tiers, role-based access control. Also contributed REST APIs, MongoDB query optimization, and JWT/RBAC middleware. Built a cross-platform Electron + React desktop app with signed installers across Windows, macOS, and Linux.',
+    },
+    {
+      role: 'Frontend Developer',
+      company: 'Zignuts Technolab',
+      location: 'Gandhinagar',
+      period: 'Dec 2022 → May 2023',
+      body: 'Delivered the customer booking flow and partner-garage dashboard for a Dubai-based premium car maintenance platform (Next.js, Ant Design). Mobile-first, iOS/Safari tuned, Careem Pay integration.',
+    },
+  ],
+
+  education: [
+    {
+      program: "Bachelor's of Engineering (Computer Engineering)",
+      institute: 'Shankersinh Vaghela Bapu Institute of Technology',
+      year: '2022',
+      location: 'Gandhinagar, Gujarat',
+      score: '6.92 CGPA',
+    },
+    {
+      program: 'Diploma (Computer Engineering)',
+      institute: 'N.B. Patel Polytechnic',
+      year: '2019',
+      location: 'Mehsana, Gujarat',
+      score: '8.13 CGPA',
+    },
+  ],
+};
