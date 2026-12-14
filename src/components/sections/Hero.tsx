@@ -41,7 +41,7 @@ export function Hero() {
       >
         A frontend engineer shipping <span className="accent font-semibold">collaborative tools</span> and{' '}
         <span className="accent font-semibold">AI interfaces</span>. Three years at Rapidise building a globally-deployed
-        enterprise SaaS platform — dashboards, access control, billing, live video. Now shipping open-source in the
+        enterprise SaaS platform — live camera and IoT dashboards, device configuration, billing, live video. Now shipping open-source in the
         margins.
       </motion.p>
 

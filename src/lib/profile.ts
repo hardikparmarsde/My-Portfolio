@@ -55,16 +55,16 @@ export const profile: Profile = {
 
   hero: {
     intro: [
-      'A frontend engineer shipping collaborative tools and AI interfaces. Three years at Rapidise building a globally-deployed enterprise SaaS platform — dashboards, access control, billing, live video. Now shipping open-source in the margins.',
+      'A frontend engineer shipping collaborative tools and AI interfaces. Three years at Rapidise building a globally-deployed enterprise SaaS platform — live camera and IoT dashboards, device configuration, billing, live video. Now shipping open-source in the margins.',
     ],
   },
 
   about: {
     paragraphs: [
-      "I've spent three years at Rapidise owning frontend delivery of fifteen production modules on a globally-deployed enterprise SaaS surveillance platform — dashboards, device configuration, billing, role-based access control, live video with timeline scrubbing.",
-      'My core stack is React, Next.js, and TypeScript, with Redux Toolkit, TanStack Query, React Hook Form, Material UI, Tailwind, and React Flow. I translate Figma into pixel-perfect UIs and think carefully about loading, empty, error, and streaming states — the places where products feel unfinished when nobody pays attention to them.',
-      'I contribute backend when a feature needs it: REST endpoints in Node/Express, MongoDB query optimization, JWT/RBAC middleware, Puppeteer-based PDF pipelines. I shipped a cross-platform Electron desktop app for IoT audio hardware control across Windows, macOS, and Linux, with signed installers for all three.',
-      "Outside work I write code because I like writing code. Marginalia and RepoCrawler are where I iterate on patterns I can't try at the day job — CRDT merges, streaming LLM responses, offline-first sync, the ergonomics of cited AI output.",
+      "I've spent three years at Rapidise shipping 10+ production modules on a globally-deployed enterprise SaaS surveillance platform — NVR and camera configuration, live streaming, scheduled streams, billing, live event notifications, and real-time IoT dashboards that render live MQTT events from 360° car dashcams and police bodycams over WebSockets.",
+      'My core stack is React, Next.js, and TypeScript, with Redux Toolkit, TanStack Query, React Hook Form, Material UI and Tailwind, and I've contributed to an Angular codebase too. I translate Figma into pixel-perfect UIs and think carefully about loading, empty, error, and streaming states — the places where products feel unfinished when nobody pays attention to them.',
+      'I contribute backend when a feature needs it: REST endpoints in Node/Express, MongoDB query optimization, JWT authentication middleware, HTML templates for a Puppeteer PDF pipeline. As the sole engineer, I shipped a cross-platform Electron desktop app that plays client playlists on wellness-pod audio hardware, with signed installers for Windows, macOS, and Linux.',
+      "Outside work I write code because I like writing code. Marginalia and RepoCrawler are where I iterate on patterns I can't try at the day job — CRDT merges, multi-provider LLM responses, offline-first sync, the ergonomics of cited AI output.",
     ],
     focusAreas: [
       {
@@ -75,7 +75,7 @@ export const profile: Profile = {
       {
         kicker: '· Pattern',
         title: 'AI-First Product UI',
-        body: 'Citations, confidence states, "no match" handling, streaming responses, cost-controlled LLM pipelines.',
+        body: 'Provider-agnostic LLM pipelines, prompt caching, rate-limit-aware retries, and evals that measure precision, recall and cost.',
       },
       {
         kicker: '· Platform',
@@ -107,7 +107,7 @@ export const profile: Profile = {
         'Jest · Playwright',
       ],
       highlights:
-        'LCP 0.96 s · CLS 0.00 · TTFB 24 ms · 153 KB initial JS · Lighthouse 96 / 100 / 100 · 25 Jest + 9 Playwright tests passing.',
+        'Measured on production (desktop, Dec 2026): Lighthouse 100 performance · LCP 0.6 s · CLS 0 · 153 KB initial JS · 25 Jest + 9 Playwright tests passing.',
       links: {
         live: 'https://marginalia-vert.vercel.app',
         source: 'https://github.com/hardikparmarsde/marginalia',
@@ -128,7 +128,7 @@ export const profile: Profile = {
       description:
         'Paste a repository URL; in under a minute, get issues scored by skill match, a codebase map with difficulty tags, extracted contribution conventions, and a recommended first PR for your profile.',
       subdescription:
-        "Multi-provider LLM pipeline (Claude + Gemini) so the ground never shifts when one model regresses. Streaming server actions. Daily per-user rate limits. A nightly eval harness that benchmarks precision@3 against a ten-repo gold set — because you can't improve a prompt you aren't measuring.",
+        "Multi-provider LLM pipeline (Claude + Gemini) so the ground never shifts when one model regresses. Prompt caching and daily per-user rate limits. A nightly eval harness that benchmarks precision@3 against a ten-repo gold set — because you can't improve a prompt you aren't measuring.",
       tech: [
         'Next.js 16',
         'React 19',
@@ -181,7 +181,7 @@ export const profile: Profile = {
       company: 'Rapidise Inc.',
       location: 'Ahmedabad',
       period: 'Aug 2023 → Dec 2026',
-      body: 'Owned frontend delivery of 15+ production modules on a globally-deployed enterprise SaaS platform. Real-time dashboards, live-updating charts, filterable admin tables, billing with plan-based tiers, role-based access control. Also contributed REST APIs, MongoDB query optimization, and JWT/RBAC middleware. Built a cross-platform Electron + React desktop app with signed installers across Windows, macOS, and Linux.',
+      body: 'Shipped 10+ production modules on a globally-deployed enterprise SaaS and video surveillance platform: NVR and camera configuration, live streaming, scheduled streams, billing, live event notifications, and real-time IoT dashboards (MQTT events rendered over WebSockets, including dashcams and bodycams). As the sole engineer, built a cross-platform Electron + React desktop app with signed installers for Windows, macOS, and Linux. Contributed to a client\'s Angular project management platform and added REST endpoints and JWT authentication middleware with the backend team.',
     },
     {
       role: 'Frontend Developer Intern',
