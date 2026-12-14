@@ -1,7 +1,6 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { profile } from '@/lib/profile';
 
 export function Hero() {
   return (
@@ -55,7 +54,7 @@ export function Hero() {
         <span>· React · Next.js · TypeScript</span>
         <span>
           ·{' '}
-          <a href={`mailto:${profile.email}`} className="link">
+          <a href="#contact" className="link">
             get in touch
           </a>
         </span>
