@@ -66,7 +66,7 @@ export function CommandPalette() {
             />
           </div>
           <Command.List className="max-h-[420px] overflow-y-auto p-2 text-sm">
-            <Command.Empty className="px-3 py-6 text-center text-xs text-stone-500 dark:text-zinc-500">
+            <Command.Empty className="px-3 py-6 text-center text-[13px] text-stone-600 dark:text-zinc-400">
               No results.
             </Command.Empty>
 
@@ -80,7 +80,7 @@ export function CommandPalette() {
             <Group heading="Projects">
               {profile.projects.map((p) => (
                 <Item key={p.slug} onSelect={() => go(p.links.caseStudy || p.links.live || '/')} icon={FileText}>
-                  <span className="text-stone-500 dark:text-zinc-500 text-xs mr-1">·</span>
+                  <span className="text-stone-600 dark:text-zinc-400 text-[13px] mr-1">·</span>
                   {p.title}
                 </Item>
               ))}
@@ -109,7 +109,7 @@ export function CommandPalette() {
               </Item>
             </Group>
           </Command.List>
-          <div className="px-3 py-2 border-t border-stone-200 dark:border-zinc-900 flex items-center justify-between text-xs font-mono text-stone-500 dark:text-zinc-500">
+          <div className="px-3 py-2 border-t border-stone-200 dark:border-zinc-900 flex items-center justify-between text-[13px] font-mono text-stone-600 dark:text-zinc-400">
             <span>↑↓ navigate · ↵ select · esc close</span>
             <span>⌘K</span>
           </div>
@@ -123,7 +123,7 @@ function Group({ heading, children }: { heading: string; children: React.ReactNo
   return (
     <Command.Group
       heading={heading}
-      className="text-[10px] font-mono text-stone-500 dark:text-zinc-500 uppercase tracking-wider px-2 pt-3 pb-1 first:pt-1"
+      className="text-xs font-mono text-stone-600 dark:text-zinc-400 uppercase tracking-wider px-2 pt-3 pb-1 first:pt-1"
     >
       {children}
     </Command.Group>
@@ -149,7 +149,7 @@ function Item({
       <Icon className="w-3.5 h-3.5 shrink-0 opacity-70" />
       <span className="flex-1 truncate">{children}</span>
       {shortcut && (
-        <span className="font-mono text-[10px] text-stone-500 dark:text-zinc-500 border border-stone-300 dark:border-zinc-700 px-1.5 py-0.5 rounded">
+        <span className="font-mono text-xs text-stone-600 dark:text-zinc-400 border border-stone-300 dark:border-zinc-700 px-1.5 py-0.5 rounded">
           {shortcut}
         </span>
       )}

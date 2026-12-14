@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import { Inter, JetBrains_Mono, EB_Garamond } from 'next/font/google';
+import { Inter, JetBrains_Mono, Space_Grotesk } from 'next/font/google';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import { Nav } from '@/components/Nav';
 import { Footer } from '@/components/Footer';
@@ -18,10 +18,10 @@ const mono = JetBrains_Mono({
   display: 'swap',
 });
 
-const serif = EB_Garamond({
+const display = Space_Grotesk({
   subsets: ['latin'],
-  style: ['normal', 'italic'],
-  variable: '--font-serif',
+  weight: ['500', '600', '700'],
+  variable: '--font-display',
   display: 'swap',
 });
 
@@ -52,7 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${mono.variable} ${serif.variable}`}
+      className={`${inter.variable} ${mono.variable} ${display.variable}`}
       suppressHydrationWarning
     >
       <body className="antialiased font-sans min-h-screen flex flex-col">
