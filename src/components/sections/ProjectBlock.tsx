@@ -12,16 +12,16 @@ export function ProjectBlock({ project, index }: { project: Project; index: numb
       transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
       className="mb-16"
     >
-      <div className="flex items-baseline justify-between mb-2 text-xs font-mono text-stone-500 dark:text-zinc-500">
+      <div className="flex items-baseline justify-between mb-2 text-[13px] font-mono text-stone-600 dark:text-zinc-400">
         <span>No. {String(index + 1).padStart(2, '0')} — Open Source</span>
         <span>{project.date}</span>
       </div>
-      <h3 className="font-serif italic text-3xl text-stone-900 dark:text-zinc-100 mb-2">{project.title}</h3>
-      <p className="font-serif text-[18px] leading-relaxed text-stone-800 dark:text-zinc-200 mb-4">
+      <h3 className="font-display font-bold tracking-tight text-3xl text-stone-900 dark:text-zinc-100 mb-2">{project.title}</h3>
+      <p className="font-sans text-[18px] leading-relaxed text-stone-800 dark:text-zinc-200 mb-4">
         {project.description}
       </p>
       {project.subdescription && (
-        <p className="font-serif text-[18px] leading-relaxed text-stone-800 dark:text-zinc-200 mb-5">
+        <p className="font-sans text-[18px] leading-relaxed text-stone-800 dark:text-zinc-200 mb-5">
           {project.subdescription}
         </p>
       )}
@@ -48,13 +48,13 @@ export function ProjectBlock({ project, index }: { project: Project; index: numb
             href={project.links.source}
             target="_blank"
             rel="noreferrer"
-            className="link text-stone-500 dark:text-zinc-500"
+            className="link text-stone-600 dark:text-zinc-400"
           >
             github
           </a>
         )}
         {project.links.caseStudy && (
-          <a href={project.links.caseStudy} className="link text-stone-500 dark:text-zinc-500">
+          <a href={project.links.caseStudy} className="link text-stone-600 dark:text-zinc-400">
             read the case study
           </a>
         )}

@@ -180,11 +180,11 @@ export const profile: Profile = {
       role: 'Software Development Engineer',
       company: 'Rapidise Inc.',
       location: 'Ahmedabad',
-      period: 'Aug 2023 → present',
+      period: 'Aug 2023 → Dec 2026',
       body: 'Owned frontend delivery of 15+ production modules on a globally-deployed enterprise SaaS platform. Real-time dashboards, live-updating charts, filterable admin tables, billing with plan-based tiers, role-based access control. Also contributed REST APIs, MongoDB query optimization, and JWT/RBAC middleware. Built a cross-platform Electron + React desktop app with signed installers across Windows, macOS, and Linux.',
     },
     {
-      role: 'Frontend Developer',
+      role: 'Frontend Developer Intern',
       company: 'Zignuts Technolab',
       location: 'Gandhinagar',
       period: 'Dec 2022 → May 2023',

@@ -3,7 +3,7 @@ import { ThemeToggle } from './ThemeToggle';
 
 export function Nav() {
   return (
-    <nav className="max-w-3xl mx-auto px-6 pt-8 flex items-center justify-between text-xs font-mono text-stone-500 dark:text-zinc-500 relative z-10">
+    <nav className="max-w-3xl mx-auto px-6 pt-8 flex items-center justify-between text-[13px] font-mono text-stone-600 dark:text-zinc-400 relative z-10">
       <Link href="/" className="hover:text-stone-900 dark:hover:text-zinc-100 transition">
         Hardik Parmar — Frontend Engineer
       </Link>
