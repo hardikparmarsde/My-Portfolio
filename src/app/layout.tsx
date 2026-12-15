@@ -28,7 +28,7 @@ const display = Space_Grotesk({
 export const metadata: Metadata = {
   title: 'Hardik Parmar — Frontend Engineer',
   description:
-    'Frontend engineer shipping collaborative tools and AI interfaces. Three years at Rapidise building enterprise SaaS. Open-source: Marginalia, RepoCrawler.',
+    'Frontend engineer shipping collaborative tools and AI interfaces. Two and a half years at Rapidise building enterprise SaaS. Open-source: Marginalia, RepoCrawler.',
   icons: {
     icon: '/favicon.ico',
   },

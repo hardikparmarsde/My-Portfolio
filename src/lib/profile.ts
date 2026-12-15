@@ -55,16 +55,16 @@ export const profile: Profile = {
 
   hero: {
     intro: [
-      'A frontend engineer shipping collaborative tools and AI interfaces. Three years at Rapidise building a globally-deployed enterprise SaaS platform — live camera and IoT dashboards, device configuration, billing, live video. Now shipping open-source in the margins.',
+      'A frontend engineer shipping collaborative tools and AI interfaces. Two and a half years at Rapidise building a globally-deployed enterprise SaaS platform — live camera and IoT dashboards, device configuration, billing, live video. Now shipping open-source in the margins.',
     ],
   },
 
   about: {
     paragraphs: [
-      "I've spent three years at Rapidise shipping 10+ production modules on a globally-deployed enterprise SaaS surveillance platform — NVR and camera configuration, live streaming, scheduled streams, billing, live event notifications, and real-time IoT dashboards that render live MQTT events from 360° car dashcams and police bodycams over WebSockets.",
+      "Most recently at Rapidise I shipped 10 production modules on a globally-deployed enterprise SaaS surveillance platform — NVR and camera configuration, live streaming, scheduled streams, billing, and live event notifications. In my first period there I shipped 5 production modules and built real-time IoT dashboards that render live MQTT events from 360° car dashcams and police bodycams over WebSockets.",
       'My core stack is React, Next.js, and TypeScript, with Redux Toolkit, TanStack Query, React Hook Form, Material UI and Tailwind, and I have also contributed to an Angular codebase. I translate Figma into pixel-perfect UIs and think carefully about loading, empty, error, and streaming states — the places where products feel unfinished when nobody pays attention to them.',
       'I contribute backend when a feature needs it: REST endpoints in Node/Express, MongoDB query optimization, JWT authentication middleware, HTML templates for a Puppeteer PDF pipeline. As the sole engineer, I shipped a cross-platform Electron desktop app that plays client playlists on wellness-pod audio hardware, with signed installers for Windows, macOS, and Linux.',
-      "Outside work I write code because I like writing code. Marginalia and RepoCrawler are where I iterate on patterns I can't try at the day job — CRDT merges, multi-provider LLM responses, offline-first sync, the ergonomics of cited AI output.",
+      "Outside work I write code because I like writing code. Marginalia and RepoCrawler are where I iterate on patterns I can't try at work — CRDT merges, multi-provider LLM responses, offline-first sync, the ergonomics of cited AI output.",
     ],
     focusAreas: [
       {
@@ -177,11 +177,25 @@ export const profile: Profile = {
 
   experience: [
     {
+      role: 'Software Development Engineer 2',
+      company: 'Rapidise Inc.',
+      location: 'Ahmedabad',
+      period: 'Jan 2026 → Dec 2026',
+      body: 'Shipped 10 production modules on a globally-deployed enterprise SaaS and video surveillance platform: NVR and camera configuration, live streaming, scheduled streams, billing, AI event rules, and live event notifications. As the sole engineer, built a cross-platform Electron + React desktop app with signed installers for Windows, macOS, and Linux. Added REST endpoints and JWT authentication middleware with the backend team. Rejoined at L2 and received the Synergy Award (Q1 2026).',
+    },
+    {
+      role: 'Career break',
+      company: '',
+      location: '',
+      period: 'Feb 2025 → Dec 2025',
+      body: '',
+    },
+    {
       role: 'Software Development Engineer',
       company: 'Rapidise Inc.',
       location: 'Ahmedabad',
-      period: 'Aug 2023 → Dec 2026',
-      body: 'Shipped 10+ production modules on a globally-deployed enterprise SaaS and video surveillance platform: NVR and camera configuration, live streaming, scheduled streams, billing, live event notifications, and real-time IoT dashboards (MQTT events rendered over WebSockets, including dashcams and bodycams). As the sole engineer, built a cross-platform Electron + React desktop app with signed installers for Windows, macOS, and Linux. Contributed to a client\'s Angular project management platform and added REST endpoints and JWT authentication middleware with the backend team.',
+      period: 'Aug 2023 → Jan 2025',
+      body: 'Shipped 5 production modules. Built real-time IoT dashboards: live device events over MQTT, rendered in the browser over WebSockets, including 360° car dashcams and police bodycams. Contributed to a client project management platform in Angular: resource management, work logs, and project and task tracking.',
     },
     {
       role: 'Frontend Developer Intern',
