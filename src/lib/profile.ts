@@ -187,14 +187,14 @@ export const profile: Profile = {
       role: 'Career break',
       company: '',
       location: '',
-      period: 'Feb 2025 → Dec 2025',
+      period: 'Mar 2025 → Dec 2025',
       body: '',
     },
     {
       role: 'Software Development Engineer',
       company: 'Rapidise Inc.',
       location: 'Ahmedabad',
-      period: 'Aug 2023 → Jan 2025',
+      period: 'Aug 2023 → Feb 2025',
       body: 'Shipped 5 production modules. Built real-time IoT dashboards: live device events over MQTT, rendered in the browser over WebSockets, including 360° car dashcams and police bodycams. Contributed to a client project management platform in Angular: resource management, work logs, and project and task tracking.',
     },
     {
