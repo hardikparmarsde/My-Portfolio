@@ -63,7 +63,7 @@ export const profile: Profile = {
     paragraphs: [
       "Most recently at Rapidise I shipped 10 production modules on a globally-deployed enterprise SaaS surveillance platform — NVR and camera configuration, live streaming, scheduled streams, billing, and live event notifications. In my first period there I shipped 5 production modules and built real-time IoT dashboards that render live MQTT events from 360° car dashcams and police bodycams over WebSockets.",
       'My core stack is React, Next.js, and TypeScript, with Redux Toolkit, TanStack Query, React Hook Form, Material UI and Tailwind, and I have also contributed to an Angular codebase. I translate Figma into pixel-perfect UIs and think carefully about loading, empty, error, and streaming states — the places where products feel unfinished when nobody pays attention to them.',
-      'I contribute backend when a feature needs it: REST endpoints in Node/Express, MongoDB query optimization, JWT authentication middleware, HTML templates for a Puppeteer PDF pipeline. As the sole engineer, I shipped a cross-platform Electron desktop app that plays client playlists on wellness-pod audio hardware, with signed installers for Windows, macOS, and Linux.',
+      'I contribute backend when a feature needs it: REST endpoints in Node/Express, MongoDB query optimization, JWT authentication middleware, HTML templates for a Puppeteer PDF pipeline. As the sole engineer, I built an Electron desktop app for Windows, macOS, and Linux that plays client playlists on wellness-pod audio hardware. It was released on macOS to US customers, with automatic HDMI audio detection.',
       "Outside work I write code because I like writing code. Marginalia and RepoCrawler are where I iterate on patterns I can't try at work — CRDT merges, multi-provider LLM responses, offline-first sync, the ergonomics of cited AI output.",
     ],
     focusAreas: [
@@ -75,7 +75,7 @@ export const profile: Profile = {
       {
         kicker: '· Pattern',
         title: 'AI-First Product UI',
-        body: 'Provider-agnostic LLM pipelines, prompt caching, rate-limit-aware retries, and evals that measure precision, recall and cost.',
+        body: 'Provider-agnostic LLM pipelines, deadlines and fallbacks between providers, rate-limit-aware retries, and evals that measure precision and recall.',
       },
       {
         kicker: '· Platform',
@@ -93,9 +93,9 @@ export const profile: Profile = {
       description:
         'A rich-text block editor built on Tiptap/ProseMirror, with real-time multiplayer through Yjs CRDT and an offline-first persistence layer. The goal was a tool that worked like Notion but lived on your own infrastructure — the kind of editor you wouldn’t be embarrassed to ship.',
       subdescription:
-        "The hard parts were honest ones: bridging ProseMirror's ordered steps with Yjs's commutative updates without flicker; hitting 60 fps on 10,000-block documents without writing a windowing library; and offline edits that don't clobber on reconnect. Numbers below are measured on prod, not aspirational.",
+        "The hard parts were honest ones: bridging ProseMirror's ordered steps with Yjs's commutative updates without flicker; keeping long documents light with the browser's own content-visibility instead of a windowing library; and offline edits that don't clobber on reconnect.",
       tech: [
-        'Next.js 15',
+        'Next.js 16',
         'React 19',
         'TypeScript',
         'Tiptap/ProseMirror',
@@ -107,7 +107,7 @@ export const profile: Profile = {
         'Jest · Playwright',
       ],
       highlights:
-        'Measured on production (desktop, Dec 2026): Lighthouse 100 performance · LCP 0.6 s · CLS 0 · 153 KB initial JS · 25 Jest + 9 Playwright tests passing.',
+        'Checked Dec 2026: 25 unit tests and 9 browser tests passing · Lighthouse accessibility 96 and SEO 100 · CLS 0.',
       links: {
         live: 'https://marginalia-vert.vercel.app',
         source: 'https://github.com/hardikparmarsde/marginalia',
@@ -126,16 +126,18 @@ export const profile: Profile = {
       title: 'RepoCrawler',
       tagline: 'AI contributor-onboarding for GitHub',
       description:
-        'Paste a repository URL; in under a minute, get issues scored by skill match, a codebase map with difficulty tags, extracted contribution conventions, and a recommended first PR for your profile.',
+        'Paste a repository URL; in a few minutes, get open issues ranked for your skills, the contribution rules quoted from the project guide, setup commands, a folder map, and a suggested first issue.',
       subdescription:
-        "Multi-provider LLM pipeline (Claude + Gemini) so the ground never shifts when one model regresses. Prompt caching and daily per-user rate limits. A nightly eval harness that benchmarks precision@3 against a ten-repo gold set — because you can't improve a prompt you aren't measuring.",
+        "AI estimates how hard each issue is; plain code does the ranking and checks that every quoted rule is really in the guide. Works with Groq, Gemini or Claude, and Groq takes over when Gemini is slow. Progress streams live and survives a refresh. I test the matches against issues I picked by hand: on a small set of 3 repos, precision@3 went from 0% to 44%.",
       tech: [
         'Next.js 16',
         'React 19',
         'TypeScript',
         'Drizzle + Postgres',
-        'Anthropic',
-        'Google GenAI',
+        'Groq',
+        'Gemini',
+        'Claude',
+        'Server-Sent Events',
         'NextAuth',
         'Octokit',
       ],
@@ -161,7 +163,7 @@ export const profile: Profile = {
       slug: 'content-visibility-virtualization',
       title: 'content-visibility: auto, or how browsers virtualize for free',
       excerpt:
-        'Sixty frames per second on a ten-thousand-block document, without writing a single line of windowing code.',
+        'How the browser can skip the work for blocks you can’t see, without a single line of windowing code.',
       date: '22 Nov 2026',
       readTime: '4 min',
     },
@@ -181,7 +183,7 @@ export const profile: Profile = {
       company: 'Rapidise Inc.',
       location: 'Ahmedabad',
       period: 'Jan 2026 → Dec 2026',
-      body: 'Shipped 10 production modules on a globally-deployed enterprise SaaS and video surveillance platform: NVR and camera configuration, live streaming, scheduled streams, billing, AI event rules, and live event notifications. As the sole engineer, built a cross-platform Electron + React desktop app with signed installers for Windows, macOS, and Linux. Added REST endpoints and JWT authentication middleware with the backend team. Rejoined at L2 and received the Synergy Award (Q1 2026).',
+      body: 'Shipped 10 production modules on a globally-deployed enterprise SaaS and video surveillance platform: NVR and camera configuration, live streaming, scheduled streams, billing, AI event rules, and live event notifications. As the sole engineer, built an Electron + React desktop app for Windows, macOS, and Linux, released on macOS to US customers with automatic HDMI audio detection. Added REST endpoints and JWT authentication middleware with the backend team. Rejoined at L2 and received the Synergy Award (Q1 2026).',
     },
     {
       role: 'Career break',
