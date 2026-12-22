@@ -7,7 +7,6 @@ import { useTheme } from 'next-themes';
 import {
   FileText,
   Home,
-  Pencil,
   User,
   Briefcase,
   Github,
@@ -73,7 +72,6 @@ export function CommandPalette() {
             <Group heading="Pages">
               <Item onSelect={() => go('/')} icon={Home}>Home</Item>
               <Item onSelect={() => go('/#work')} icon={Briefcase}>Work</Item>
-              <Item onSelect={() => go('/#writing')} icon={Pencil}>Writing</Item>
               <Item onSelect={() => go('/#about')} icon={User}>About</Item>
             </Group>
 
@@ -81,14 +79,6 @@ export function CommandPalette() {
               {profile.projects.map((p) => (
                 <Item key={p.slug} onSelect={() => go(p.links.caseStudy || p.links.live || '/')} icon={FileText}>
                   <span className="text-stone-600 dark:text-zinc-400 text-[13px] mr-1">·</span>
-                  {p.title}
-                </Item>
-              ))}
-            </Group>
-
-            <Group heading="Writing">
-              {profile.posts.map((p) => (
-                <Item key={p.slug} onSelect={() => go(`/writing/${p.slug}`)} icon={Pencil}>
                   {p.title}
                 </Item>
               ))}

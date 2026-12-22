@@ -13,14 +13,6 @@ export type Project = {
   images?: string[];
 };
 
-export type Post = {
-  slug: string;
-  title: string;
-  excerpt: string;
-  date: string; // "07 Dec 2026"
-  readTime: string; // "6 min"
-};
-
 export type ExperienceEntry = {
   role: string;
   company: string;
@@ -39,7 +31,6 @@ export type Profile = {
   hero: { intro: string[] };
   about: { paragraphs: string[]; focusAreas: FocusArea[] };
   projects: Project[];
-  posts: Post[];
   experience: ExperienceEntry[];
   education: { program: string; institute: string; year: string; location: string; score?: string }[];
 };
@@ -147,33 +138,6 @@ export const profile: Profile = {
       },
       date: 'Oct 2026',
       images: ['/projects/repocrawler-1.png', '/projects/repocrawler-2.png', '/projects/repocrawler-3.png', '/projects/repocrawler-4.png'],
-    },
-  ],
-
-  posts: [
-    {
-      slug: 'bridging-prosemirror-yjs',
-      title: 'Bridging ProseMirror and Yjs without the flicker',
-      excerpt:
-        'Two cursors on the same character, no conflict modal, no visual flicker. The subtlety is in selection mapping.',
-      date: '07 Dec 2026',
-      readTime: '6 min',
-    },
-    {
-      slug: 'content-visibility-virtualization',
-      title: 'content-visibility: auto, or how browsers virtualize for free',
-      excerpt:
-        'How the browser can skip the work for blocks you can’t see, without a single line of windowing code.',
-      date: '22 Nov 2026',
-      readTime: '4 min',
-    },
-    {
-      slug: 'pwa-offline-sync',
-      title: 'Shipping a PWA that actually works offline',
-      excerpt:
-        'The service-worker pattern that stopped losing writes. Why IndexedDB + background sync is finally practical in 2026.',
-      date: '14 Oct 2026',
-      readTime: '7 min',
     },
   ],
 

@@ -11,9 +11,6 @@ export function Nav() {
         <Link href="/#work" className="hover:text-stone-900 dark:hover:text-zinc-100 transition">
           work
         </Link>
-        <Link href="/#writing" className="hover:text-stone-900 dark:hover:text-zinc-100 transition">
-          writing
-        </Link>
         <Link href="/#about" className="hover:text-stone-900 dark:hover:text-zinc-100 transition">
           about
         </Link>
